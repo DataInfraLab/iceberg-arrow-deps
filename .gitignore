@@ -1,0 +1,9 @@
+# Build directories are generated and should not be committed.
+build-*/
+arrow-apache-arrow-*/
+
+# Source tarball is downloaded on first build (~17 MB).  The version pinned in
+# build_arrow.sh is committed so that offline builds work out of the box.
+# Other/older tarballs are still ignored.
+apache-arrow-*.tar.gz
+!apache-arrow-24.0.0.tar.gz
